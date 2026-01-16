@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri&display=swap');
+
+body {
+    font-family: 'Amiri', 'Times New Roman', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+
+    /* Subtle geometric pattern */
+    background: radial-gradient(circle at top, #2f3e52, #1e2a38);
+color: #f1f1f1;
+
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+
+    color: #2b2b2b;
+}
+
+.container {
+    text-align: center;
+    background-color: #ffffff;
+    margin: 1rem;
+    border-radius: 20px;
+    border: 2px solid #c47a2c;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Header */
+.arch-header h1 {
+    color: #1e2a38;
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.decorative-line {
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #c47a2c, transparent);
+    width: 60%;
+    margin: 0 auto 1.5rem auto;
+}
+
+/* Input Area */
+.input-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 10px;
+    background: #f9f7f3;
+    padding: 15px;
+}
+
+.input-group label {
+    font-size: 0.9rem;
+    color: #1e2a38;
+    margin-bottom: 5px;
+}
+
+.input-container input {
+    width: 50px;
+    padding: 8px;
+    border: 1px solid #c47a2c;
+    border-radius: 5px;
+    outline: none;
+    text-align: center;
+    font-family: 'Amiri', serif;
+    font-size: 1.1rem;
+    background-color: #ffffff;
+    color: #2b2b2b;
+}
+
+.setbutton {
+    background-color: #1e2a38;
+    color: white;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Amiri', serif;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.setbutton:hover {
+    background-color: #2f3e52;
+}
+
+/* Info */
+.info-container {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1rem;
+    color: #555;
+    padding-bottom: 10px;
+}
+
+/* Counter Ring */
+.main-count-ring {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #c47a2c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 1rem auto;
+    font-size: 3.5rem;
+    color: #1e2a38;
+    background-color: #f9f7f3;
+    box-shadow: inset 0 0 12px rgba(0,0,0,0.1);
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 1.1rem;
+}
+
+/* Buttons */
+#increment-btn {
+    color: white;
+    background-color: #1e2a38;
+    width: 80%;
+    padding: 1rem;
+    font-size: 1.5rem;
+    border-radius: 30px;
+    border: 2px solid #1e2a38;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: all 0.2s;
+}
+
+#increment-btn:hover {
+    background-color: #2f3e52;
+}
+
+#reset-btn {
+    background-color: transparent;
+    color: #b23a3a;
+    border: 2px solid #b23a3a;
+    width: 80%;
+    padding: 1rem;
+    font-size: 1.5rem;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: all 0.2s;
+}
+
+#reset-btn:hover:not(:disabled) {
+    background-color: #b23a3a;
+    color: white;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    border-color: #ccc;
+    background-color: #ccc;
+    color: #666;
+}
+
+/* Success */
+#success-message {
+    margin-top: 1.5rem;
+    font-weight: bold;
+    color: #c47a2c;
+    font-size: 1.2rem;
+}
